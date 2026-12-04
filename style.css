@@ -1,0 +1,69 @@
+
+/* General */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  padding: 40px;
+  text-align: center;
+}
+
+/* Title */
+h1 {
+  margin-bottom: 30px;
+  color: #333;
+}
+
+/* Input */
+label {
+  font-size: 16px;
+  margin-right: 5px;
+}
+
+input {
+  padding: 10px;
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+}
+
+/* Button */
+button {
+  padding: 10px 15px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #2980b9;
+}
+
+/* Tasks List */
+.tasks_list {
+  list-style: none;
+  margin: 25px auto;
+  max-width: 400px;
+}
+
+.tasks_list li {
+  background-color: white;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  text-align: left;
+}
+
+/* Completed Tasks */
+#complete_task {
+  margin-top: 20px;
+  color: #555;
+}
