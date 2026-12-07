@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="/todo_list.css">
+    <link rel="stylesheet" href="/todo_list.css" />
     <title>todo-list</title>
   </head>
   <body>
@@ -13,7 +13,9 @@
       <input type="text" id="task_field" name="task" />
       <button type="button" id="Add_task_button">Add New Task</button>
       <ul class="tasks_list"></ul>
-      <p id="complete_task">Completed tasks: 0</p>
+      <p id="complete_task">
+        Completed tasks: <span id="completed_task_num"></span>
+      </p>
     </div>
 
     <script src="todo_list.js"></script>
